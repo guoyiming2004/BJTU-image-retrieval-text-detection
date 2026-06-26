@@ -1,0 +1,812 @@
+[
+  {
+    "id": "fhy-12k4jb1k421",
+    "file_name": "fhy-12k4jb1k421.jpg",
+    "relative_path": "query/fhy-12k4jb1k421.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-20250506194938",
+    "file_name": "fhy-20250506194938.jpg",
+    "relative_path": "query/fhy-20250506194938.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-202505071933041",
+    "file_name": "fhy-202505071933041.jpg",
+    "relative_path": "query/fhy-202505071933041.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-20260511140018_130_105(1)",
+    "file_name": "fhy-20260511140018_130_105(1).jpg",
+    "relative_path": "query/fhy-20260511140018_130_105(1).jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-2837bfg872vd",
+    "file_name": "fhy-2837bfg872vd.jpg",
+    "relative_path": "query/fhy-2837bfg872vd.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-4f6228a6c7fbd04aa26c0f777fadedc",
+    "file_name": "fhy-4f6228a6c7fbd04aa26c0f777fadedc.jpg",
+    "relative_path": "query/fhy-4f6228a6c7fbd04aa26c0f777fadedc.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-5e2877255e30fa15ed76f844332cf5fc",
+    "file_name": "fhy-5e2877255e30fa15ed76f844332cf5fc.jpg",
+    "relative_path": "query/fhy-5e2877255e30fa15ed76f844332cf5fc.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-78834e204ffce3259503c1b32ab9cd0",
+    "file_name": "fhy-78834e204ffce3259503c1b32ab9cd0.jpg",
+    "relative_path": "query/fhy-78834e204ffce3259503c1b32ab9cd0.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-fhjsix85495112",
+    "file_name": "fhy-fhjsix85495112.jpg",
+    "relative_path": "query/fhy-fhjsix85495112.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-hxnbscxscxbbyts",
+    "file_name": "fhy-hxnbscxscxbbyts.jpg",
+    "relative_path": "query/fhy-hxnbscxscxbbyts.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-jsej11zoq",
+    "file_name": "fhy-jsej11zoq.jpg",
+    "relative_path": "query/fhy-jsej11zoq.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-n8ddq1q",
+    "file_name": "fhy-n8ddq1q.png",
+    "relative_path": "query/fhy-n8ddq1q.png",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-qegbc40198",
+    "file_name": "fhy-qegbc40198.png",
+    "relative_path": "query/fhy-qegbc40198.png",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-qoib2",
+    "file_name": "fhy-qoib2.jpg",
+    "relative_path": "query/fhy-qoib2.jpg",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "fhy-wuegad3187498",
+    "file_name": "fhy-wuegad3187498.png",
+    "relative_path": "query/fhy-wuegad3187498.png",
+    "eval_label": "fhy"
+  },
+  {
+    "id": "jx-12bn3jol13",
+    "file_name": "jx-12bn3jol13.jpg",
+    "relative_path": "query/jx-12bn3jol13.jpg",
+    "eval_label": "jx"
+  },
+  {
+    "id": "jx-1nl3llnk",
+    "file_name": "jx-1nl3llnk.jpg",
+    "relative_path": "query/jx-1nl3llnk.jpg",
+    "eval_label": "jx"
+  },
+  {
+    "id": "jx-788bdc05cbd02a07b9ffd3018211af82",
+    "file_name": "jx-788bdc05cbd02a07b9ffd3018211af82.jpg",
+    "relative_path": "query/jx-788bdc05cbd02a07b9ffd3018211af82.jpg",
+    "eval_label": "jx"
+  },
+  {
+    "id": "jx-ZKHXiW1kazWtNtR",
+    "file_name": "jx-ZKHXiW1kazWtNtR.jpg",
+    "relative_path": "query/jx-ZKHXiW1kazWtNtR.jpg",
+    "eval_label": "jx"
+  },
+  {
+    "id": "jx-ewigbaiuf2o38",
+    "file_name": "jx-ewigbaiuf2o38.jpg",
+    "relative_path": "query/jx-ewigbaiuf2o38.jpg",
+    "eval_label": "jx"
+  },
+  {
+    "id": "jx-jahhradvhvjjcnh",
+    "file_name": "jx-jahhradvhvjjcnh.jpg",
+    "relative_path": "query/jx-jahhradvhvjjcnh.jpg",
+    "eval_label": "jx"
+  },
+  {
+    "id": "jx-wqdxkv47382881",
+    "file_name": "jx-wqdxkv47382881.jpg",
+    "relative_path": "query/jx-wqdxkv47382881.jpg",
+    "eval_label": "jx"
+  },
+  {
+    "id": "kx-1vgyuhy",
+    "file_name": "kx-1vgyuhy.jpg",
+    "relative_path": "query/kx-1vgyuhy.jpg",
+    "eval_label": "kx"
+  },
+  {
+    "id": "kx-sklapp29080921",
+    "file_name": "kx-sklapp29080921.jpg",
+    "relative_path": "query/kx-sklapp29080921.jpg",
+    "eval_label": "kx"
+  },
+  {
+    "id": "mh-03e1ebaa-d9ca-4cb3-b0ed-770bec526323",
+    "file_name": "mh-03e1ebaa-d9ca-4cb3-b0ed-770bec526323.png",
+    "relative_path": "query/mh-03e1ebaa-d9ca-4cb3-b0ed-770bec526323.png",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-4598jfgknxnvb",
+    "file_name": "mh-4598jfgknxnvb.jpg",
+    "relative_path": "query/mh-4598jfgknxnvb.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-4rft76yg",
+    "file_name": "mh-4rft76yg.jpg",
+    "relative_path": "query/mh-4rft76yg.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-71d24365e68e2edfca3a37bef1458f2",
+    "file_name": "mh-71d24365e68e2edfca3a37bef1458f2.jpg",
+    "relative_path": "query/mh-71d24365e68e2edfca3a37bef1458f2.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-GIQJ5dXRkyHpxv",
+    "file_name": "mh-GIQJ5dXRkyHpxv.jpg",
+    "relative_path": "query/mh-GIQJ5dXRkyHpxv.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-P2R4U7W9B3E6H8L1",
+    "file_name": "mh-P2R4U7W9B3E6H8L1.png",
+    "relative_path": "query/mh-P2R4U7W9B3E6H8L1.png",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-cdksbfebh2345",
+    "file_name": "mh-cdksbfebh2345.jpg",
+    "relative_path": "query/mh-cdksbfebh2345.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-czd239",
+    "file_name": "mh-czd239.jpg",
+    "relative_path": "query/mh-czd239.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-fsbfyiwfwf",
+    "file_name": "mh-fsbfyiwfwf.jpg",
+    "relative_path": "query/mh-fsbfyiwfwf.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-ighru832s1d5w3",
+    "file_name": "mh-ighru832s1d5w3.jpg",
+    "relative_path": "query/mh-ighru832s1d5w3.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-mandyouhereinmyheartand817",
+    "file_name": "mh-mandyouhereinmyheartand817.png",
+    "relative_path": "query/mh-mandyouhereinmyheartand817.png",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-pZ3P6dEFfm50iq8",
+    "file_name": "mh-pZ3P6dEFfm50iq8.JPG",
+    "relative_path": "query/mh-pZ3P6dEFfm50iq8.JPG",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-uij29j229jd",
+    "file_name": "mh-uij29j229jd.jpg",
+    "relative_path": "query/mh-uij29j229jd.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "mh-wo42eo2krhi3r3",
+    "file_name": "mh-wo42eo2krhi3r3.jpg",
+    "relative_path": "query/mh-wo42eo2krhi3r3.jpg",
+    "eval_label": "mh"
+  },
+  {
+    "id": "nm-202405152208432",
+    "file_name": "nm-202405152208432.jpg",
+    "relative_path": "query/nm-202405152208432.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-2egsd1x3e86s5f",
+    "file_name": "nm-2egsd1x3e86s5f.jpg",
+    "relative_path": "query/nm-2egsd1x3e86s5f.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-333999ddw",
+    "file_name": "nm-333999ddw.jpg",
+    "relative_path": "query/nm-333999ddw.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-3617a693-2630-4559-85a9-40ba5fe22814",
+    "file_name": "nm-3617a693-2630-4559-85a9-40ba5fe22814.png",
+    "relative_path": "query/nm-3617a693-2630-4559-85a9-40ba5fe22814.png",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-76y4s0i1mvx7dzn",
+    "file_name": "nm-76y4s0i1mvx7dzn.jpg",
+    "relative_path": "query/nm-76y4s0i1mvx7dzn.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-7846a5d1",
+    "file_name": "nm-7846a5d1.jpg",
+    "relative_path": "query/nm-7846a5d1.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-adhin12872",
+    "file_name": "nm-adhin12872.png",
+    "relative_path": "query/nm-adhin12872.png",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-clp8263785432",
+    "file_name": "nm-clp8263785432.png",
+    "relative_path": "query/nm-clp8263785432.png",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-dnwgjru2313432",
+    "file_name": "nm-dnwgjru2313432.jpg",
+    "relative_path": "query/nm-dnwgjru2313432.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-ffh2iohf12",
+    "file_name": "nm-ffh2iohf12.jpg",
+    "relative_path": "query/nm-ffh2iohf12.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-fwbiwebfiqf",
+    "file_name": "nm-fwbiwebfiqf.jpg",
+    "relative_path": "query/nm-fwbiwebfiqf.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-gbvfhc6dy57nurgyh",
+    "file_name": "nm-gbvfhc6dy57nurgyh.jpg",
+    "relative_path": "query/nm-gbvfhc6dy57nurgyh.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-hfibcg57864548",
+    "file_name": "nm-hfibcg57864548.jpg",
+    "relative_path": "query/nm-hfibcg57864548.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-jb56n5y7s2",
+    "file_name": "nm-jb56n5y7s2.jpg",
+    "relative_path": "query/nm-jb56n5y7s2.jpg",
+    "eval_label": "nm"
+  },
+  {
+    "id": "nm-osahf87951",
+    "file_name": "nm-osahf87951.png",
+    "relative_path": "query/nm-osahf87951.png",
+    "eval_label": "nm"
+  },
+  {
+    "id": "sjz-202405152208453",
+    "file_name": "sjz-202405152208453.jpg",
+    "relative_path": "query/sjz-202405152208453.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-20250507193257",
+    "file_name": "sjz-20250507193257.jpg",
+    "relative_path": "query/sjz-20250507193257.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-20260511140034_148_105(1)",
+    "file_name": "sjz-20260511140034_148_105(1).jpg",
+    "relative_path": "query/sjz-20260511140034_148_105(1).jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-2f3g4h5i6j7k",
+    "file_name": "sjz-2f3g4h5i6j7k.jpg",
+    "relative_path": "query/sjz-2f3g4h5i6j7k.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-4684144sada",
+    "file_name": "sjz-4684144sada.jpg",
+    "relative_path": "query/sjz-4684144sada.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-aqrq12321",
+    "file_name": "sjz-aqrq12321.jpg",
+    "relative_path": "query/sjz-aqrq12321.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-cdiwbrfbk1456",
+    "file_name": "sjz-cdiwbrfbk1456.jpg",
+    "relative_path": "query/sjz-cdiwbrfbk1456.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-cdnqxa10162345",
+    "file_name": "sjz-cdnqxa10162345.jpg",
+    "relative_path": "query/sjz-cdnqxa10162345.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-ed4ry8u9fdrbg",
+    "file_name": "sjz-ed4ry8u9fdrbg.jpg",
+    "relative_path": "query/sjz-ed4ry8u9fdrbg.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-enfusbj4001504",
+    "file_name": "sjz-enfusbj4001504.png",
+    "relative_path": "query/sjz-enfusbj4001504.png",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-jfnwiigbg7401",
+    "file_name": "sjz-jfnwiigbg7401.jpeg",
+    "relative_path": "query/sjz-jfnwiigbg7401.jpeg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-lancfl0987",
+    "file_name": "sjz-lancfl0987.jpg",
+    "relative_path": "query/sjz-lancfl0987.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-sdad131",
+    "file_name": "sjz-sdad131.jpg",
+    "relative_path": "query/sjz-sdad131.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-wifhuornvbv6691125",
+    "file_name": "sjz-wifhuornvbv6691125.jpg",
+    "relative_path": "query/sjz-wifhuornvbv6691125.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sjz-zvytr87214",
+    "file_name": "sjz-zvytr87214.jpg",
+    "relative_path": "query/sjz-zvytr87214.jpg",
+    "eval_label": "sjz"
+  },
+  {
+    "id": "sy-3784gfg8743fhr43",
+    "file_name": "sy-3784gfg8743fhr43.jpg",
+    "relative_path": "query/sy-3784gfg8743fhr43.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-52353189bdd46ef2d500017e52751b8",
+    "file_name": "sy-52353189bdd46ef2d500017e52751b8.jpg",
+    "relative_path": "query/sy-52353189bdd46ef2d500017e52751b8.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-8705787704",
+    "file_name": "sy-8705787704.png",
+    "relative_path": "query/sy-8705787704.png",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-89vcxuy456dft37beghirwjn",
+    "file_name": "sy-89vcxuy456dft37beghirwjn.jpg",
+    "relative_path": "query/sy-89vcxuy456dft37beghirwjn.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-ajwd9q38f30",
+    "file_name": "sy-ajwd9q38f30.jpg",
+    "relative_path": "query/sy-ajwd9q38f30.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-awdfs3147867",
+    "file_name": "sy-awdfs3147867.png",
+    "relative_path": "query/sy-awdfs3147867.png",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-awh8d9q3yhf",
+    "file_name": "sy-awh8d9q3yhf.jpg",
+    "relative_path": "query/sy-awh8d9q3yhf.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-bnhjgh4438763",
+    "file_name": "sy-bnhjgh4438763.jpg",
+    "relative_path": "query/sy-bnhjgh4438763.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-djankj2r32",
+    "file_name": "sy-djankj2r32.jpg",
+    "relative_path": "query/sy-djankj2r32.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-nuisbubv",
+    "file_name": "sy-nuisbubv.jpg",
+    "relative_path": "query/sy-nuisbubv.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-ongf122",
+    "file_name": "sy-ongf122.jpg",
+    "relative_path": "query/sy-ongf122.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-rdjz1yxfassh41",
+    "file_name": "sy-rdjz1yxfassh41.jpg",
+    "relative_path": "query/sy-rdjz1yxfassh41.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-s1zz1ko12",
+    "file_name": "sy-s1zz1ko12.png",
+    "relative_path": "query/sy-s1zz1ko12.png",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-sdhbvjd",
+    "file_name": "sy-sdhbvjd.jpg",
+    "relative_path": "query/sy-sdhbvjd.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "sy-xgfafd54612011",
+    "file_name": "sy-xgfafd54612011.jpg",
+    "relative_path": "query/sy-xgfafd54612011.jpg",
+    "eval_label": "sy"
+  },
+  {
+    "id": "tsg-04",
+    "file_name": "tsg-04.jpg",
+    "relative_path": "query/tsg-04.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-202405152208511",
+    "file_name": "tsg-202405152208511.jpg",
+    "relative_path": "query/tsg-202405152208511.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-20240515220852",
+    "file_name": "tsg-20240515220852.jpg",
+    "relative_path": "query/tsg-20240515220852.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-697h6d7ghguis",
+    "file_name": "tsg-697h6d7ghguis.jpg",
+    "relative_path": "query/tsg-697h6d7ghguis.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-6xvb",
+    "file_name": "tsg-6xvb.png",
+    "relative_path": "query/tsg-6xvb.png",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-a481450saq",
+    "file_name": "tsg-a481450saq.jpg",
+    "relative_path": "query/tsg-a481450saq.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-aidhbansnlnsss",
+    "file_name": "tsg-aidhbansnlnsss.jpg",
+    "relative_path": "query/tsg-aidhbansnlnsss.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-asdjahchdswqduiwh3427jjwhef32",
+    "file_name": "tsg-asdjahchdswqduiwh3427jjwhef32.jpg",
+    "relative_path": "query/tsg-asdjahchdswqduiwh3427jjwhef32.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-asjdjksjcfrejfk9999jasjashj121",
+    "file_name": "tsg-asjdjksjcfrejfk9999jasjashj121.jpg",
+    "relative_path": "query/tsg-asjdjksjcfrejfk9999jasjashj121.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-dskjfsbjk43534",
+    "file_name": "tsg-dskjfsbjk43534.jpg",
+    "relative_path": "query/tsg-dskjfsbjk43534.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-e636ca0721e5887c69ef6b28708b9015",
+    "file_name": "tsg-e636ca0721e5887c69ef6b28708b9015.png",
+    "relative_path": "query/tsg-e636ca0721e5887c69ef6b28708b9015.png",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-gaemssry35375",
+    "file_name": "tsg-gaemssry35375.jpg",
+    "relative_path": "query/tsg-gaemssry35375.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-ksdbgjes",
+    "file_name": "tsg-ksdbgjes.jpg",
+    "relative_path": "query/tsg-ksdbgjes.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-qwrnoi289rh",
+    "file_name": "tsg-qwrnoi289rh.jpg",
+    "relative_path": "query/tsg-qwrnoi289rh.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "tsg-xfafd54612131",
+    "file_name": "tsg-xfafd54612131.jpg",
+    "relative_path": "query/tsg-xfafd54612131.jpg",
+    "eval_label": "tsg"
+  },
+  {
+    "id": "ty-1kln3l123lk1",
+    "file_name": "ty-1kln3l123lk1.png",
+    "relative_path": "query/ty-1kln3l123lk1.png",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-202405152208461",
+    "file_name": "ty-202405152208461.jpg",
+    "relative_path": "query/ty-202405152208461.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-202405152208462",
+    "file_name": "ty-202405152208462.jpg",
+    "relative_path": "query/ty-202405152208462.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-202405152208463",
+    "file_name": "ty-202405152208463.jpg",
+    "relative_path": "query/ty-202405152208463.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-902397dda144ad34c9ae6285dda20cf431ad859b",
+    "file_name": "ty-902397dda144ad34c9ae6285dda20cf431ad859b.jpeg",
+    "relative_path": "query/ty-902397dda144ad34c9ae6285dda20cf431ad859b.jpeg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-asdfinsidgn2352",
+    "file_name": "ty-asdfinsidgn2352.jpeg",
+    "relative_path": "query/ty-asdfinsidgn2352.jpeg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-d81htdtysrgsh",
+    "file_name": "ty-d81htdtysrgsh.jpg",
+    "relative_path": "query/ty-d81htdtysrgsh.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-fjdkgdf5455454",
+    "file_name": "ty-fjdkgdf5455454.jpg",
+    "relative_path": "query/ty-fjdkgdf5455454.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-jd9273",
+    "file_name": "ty-jd9273.png",
+    "relative_path": "query/ty-jd9273.png",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-m7n8b9v0c1x2z3l4",
+    "file_name": "ty-m7n8b9v0c1x2z3l4.jpg",
+    "relative_path": "query/ty-m7n8b9v0c1x2z3l4.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-sajibfoi234252",
+    "file_name": "ty-sajibfoi234252.jpeg",
+    "relative_path": "query/ty-sajibfoi234252.jpeg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-uiwoic01937892",
+    "file_name": "ty-uiwoic01937892.jpg",
+    "relative_path": "query/ty-uiwoic01937892.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-xxww2",
+    "file_name": "ty-xxww2.png",
+    "relative_path": "query/ty-xxww2.png",
+    "eval_label": "ty"
+  },
+  {
+    "id": "ty-yi9ouv6780bjntghdfkmcer",
+    "file_name": "ty-yi9ouv6780bjntghdfkmcer.jpg",
+    "relative_path": "query/ty-yi9ouv6780bjntghdfkmcer.jpg",
+    "eval_label": "ty"
+  },
+  {
+    "id": "yf-d6h1hgjdhwujd",
+    "file_name": "yf-d6h1hgjdhwujd.jpg",
+    "relative_path": "query/yf-d6h1hgjdhwujd.jpg",
+    "eval_label": "yf"
+  },
+  {
+    "id": "yf-dy789j1hdhsyghdjai",
+    "file_name": "yf-dy789j1hdhsyghdjai.jpg",
+    "relative_path": "query/yf-dy789j1hdhsyghdjai.jpg",
+    "eval_label": "yf"
+  },
+  {
+    "id": "yf-fnsjdk342324",
+    "file_name": "yf-fnsjdk342324.jpg",
+    "relative_path": "query/yf-fnsjdk342324.jpg",
+    "eval_label": "yf"
+  },
+  {
+    "id": "yf-gaduaygwjdnad",
+    "file_name": "yf-gaduaygwjdnad.jpg",
+    "relative_path": "query/yf-gaduaygwjdnad.jpg",
+    "eval_label": "yf"
+  },
+  {
+    "id": "yf-kawubc78920192",
+    "file_name": "yf-kawubc78920192.jpg",
+    "relative_path": "query/yf-kawubc78920192.jpg",
+    "eval_label": "yf"
+  },
+  {
+    "id": "yf-nvdvzuta56714",
+    "file_name": "yf-nvdvzuta56714.jpg",
+    "relative_path": "query/yf-nvdvzuta56714.jpg",
+    "eval_label": "yf"
+  },
+  {
+    "id": "yf-uiuqbn98742104",
+    "file_name": "yf-uiuqbn98742104.jpg",
+    "relative_path": "query/yf-uiuqbn98742104.jpg",
+    "eval_label": "yf"
+  },
+  {
+    "id": "yk-95ccd6cd9aa831373d98ed85e8b4b963",
+    "file_name": "yk-95ccd6cd9aa831373d98ed85e8b4b963.jpg",
+    "relative_path": "query/yk-95ccd6cd9aa831373d98ed85e8b4b963.jpg",
+    "eval_label": "yk"
+  },
+  {
+    "id": "yk-dwtutq13843780",
+    "file_name": "yk-dwtutq13843780.jpg",
+    "relative_path": "query/yk-dwtutq13843780.jpg",
+    "eval_label": "yk"
+  },
+  {
+    "id": "zx-153521",
+    "file_name": "zx-153521.png",
+    "relative_path": "query/zx-153521.png",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-202405152208482",
+    "file_name": "zx-202405152208482.jpg",
+    "relative_path": "query/zx-202405152208482.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-202505071932591",
+    "file_name": "zx-202505071932591.jpg",
+    "relative_path": "query/zx-202505071932591.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-20260511181548_156_105(1)",
+    "file_name": "zx-20260511181548_156_105(1).jpg",
+    "relative_path": "query/zx-20260511181548_156_105(1).jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-2h3r4",
+    "file_name": "zx-2h3r4.jpg",
+    "relative_path": "query/zx-2h3r4.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-308r0208w0rf0f",
+    "file_name": "zx-308r0208w0rf0f.jpg",
+    "relative_path": "query/zx-308r0208w0rf0f.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-cpyjkt5441hmlp",
+    "file_name": "zx-cpyjkt5441hmlp.jpg",
+    "relative_path": "query/zx-cpyjkt5441hmlp.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-ec0f6e51cc0bb55a3595746e86f459c",
+    "file_name": "zx-ec0f6e51cc0bb55a3595746e86f459c.jpg",
+    "relative_path": "query/zx-ec0f6e51cc0bb55a3595746e86f459c.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-eusovs21094847",
+    "file_name": "zx-eusovs21094847.jpg",
+    "relative_path": "query/zx-eusovs21094847.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-hzihaxa453",
+    "file_name": "zx-hzihaxa453.jpg",
+    "relative_path": "query/zx-hzihaxa453.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-kufbw93vr9yvbeya",
+    "file_name": "zx-kufbw93vr9yvbeya.jpg",
+    "relative_path": "query/zx-kufbw93vr9yvbeya.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-qwarewt1145141919",
+    "file_name": "zx-qwarewt1145141919.jpg",
+    "relative_path": "query/zx-qwarewt1145141919.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-sdlbp51278",
+    "file_name": "zx-sdlbp51278.jpg",
+    "relative_path": "query/zx-sdlbp51278.jpg",
+    "eval_label": "zx"
+  },
+  {
+    "id": "zx-xgfafd54612121",
+    "file_name": "zx-xgfafd54612121.jpg",
+    "relative_path": "query/zx-xgfafd54612121.jpg",
+    "eval_label": "zx"
+  }
+]

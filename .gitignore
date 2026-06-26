@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local envs
+.venv*/
+.conda-*/
+
+# Local dataset
+交大视觉印象数据集2026/
+
+# Temporary office files
+~$*
+
+# Optional large archives
+*.zip

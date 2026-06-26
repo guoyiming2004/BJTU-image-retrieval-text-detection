@@ -1,0 +1,21 @@
+{
+  "data_root": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/交大视觉印象数据集2026/image_retrieval",
+  "num_base": 7728,
+  "num_query": 135,
+  "num_base_bjtu": 2665,
+  "num_base_util_pic": 5063,
+  "query_label_counts": {
+    "fhy": 15,
+    "jx": 7,
+    "kx": 2,
+    "mh": 14,
+    "nm": 15,
+    "sjz": 15,
+    "sy": 15,
+    "tsg": 15,
+    "ty": 14,
+    "yf": 7,
+    "yk": 2,
+    "zx": 14
+  }
+}

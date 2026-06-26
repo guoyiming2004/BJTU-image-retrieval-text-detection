@@ -1,0 +1,754 @@
+{
+  "results_path": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/retrieval/dinov2_vits14_top60_results.json",
+  "det_config": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/configs/mmocr/dbnet_resnet18_jiaoda.py",
+  "det_weights": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/mmocr_dbnet_1epoch_full/best_icdar_hmean_epoch_1.pth",
+  "score_thr": 0.3,
+  "selected_queries": {
+    "fhy": [
+      "query/fhy-12k4jb1k421.jpg",
+      "query/fhy-20250506194938.jpg"
+    ],
+    "jx": [
+      "query/jx-12bn3jol13.jpg",
+      "query/jx-1nl3llnk.jpg"
+    ],
+    "kx": [
+      "query/kx-1vgyuhy.jpg",
+      "query/kx-sklapp29080921.jpg"
+    ],
+    "mh": [
+      "query/mh-03e1ebaa-d9ca-4cb3-b0ed-770bec526323.png",
+      "query/mh-4598jfgknxnvb.jpg"
+    ],
+    "nm": [
+      "query/nm-202405152208432.jpg",
+      "query/nm-2egsd1x3e86s5f.jpg"
+    ],
+    "sjz": [
+      "query/sjz-202405152208453.jpg",
+      "query/sjz-20250507193257.jpg"
+    ],
+    "sy": [
+      "query/sy-3784gfg8743fhr43.jpg",
+      "query/sy-52353189bdd46ef2d500017e52751b8.jpg"
+    ],
+    "tsg": [
+      "query/tsg-04.jpg",
+      "query/tsg-202405152208511.jpg"
+    ],
+    "ty": [
+      "query/ty-1kln3l123lk1.png",
+      "query/ty-202405152208461.jpg"
+    ],
+    "yf": [
+      "query/yf-d6h1hgjdhwujd.jpg",
+      "query/yf-dy789j1hdhsyghdjai.jpg"
+    ],
+    "yk": [
+      "query/yk-95ccd6cd9aa831373d98ed85e8b4b963.jpg",
+      "query/yk-dwtutq13843780.jpg"
+    ],
+    "zx": [
+      "query/zx-153521.png",
+      "query/zx-202405152208482.jpg"
+    ]
+  },
+  "groups": [
+    {
+      "query_file": "query/fhy-12k4jb1k421.jpg",
+      "retrieved_files": [
+        "base/BJTU/fhy-ikl12n12lo.jpg",
+        "base/BJTU/fhy-ptly916g6uvufc.jpg",
+        "base/BJTU/tsg-j9h8g7f6d5s4a3c2.jpg",
+        "base/BJTU/fhy-k8j7h6g5f4d3s2a1.jpg",
+        "base/BJTU/jx-dbd05bf5-cec6-4c8a-858b-49feabafe2fe.png",
+        "base/BJTU/zx-1n38fm8.jpg",
+        "base/BJTU/mh-sardq778516.jpg",
+        "base/BJTU/fhy-hsuigfuiaoboigb.jpg",
+        "base/BJTU/zx-ackjn1457akq.jpg",
+        "base/BJTU/zx-1456pcanjq2.jpg"
+      ],
+      "tags": [
+        "误检",
+        "误检",
+        "V",
+        "误检",
+        "V",
+        "V",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/fhy_1.png"
+    },
+    {
+      "query_file": "query/fhy-20250506194938.jpg",
+      "retrieved_files": [
+        "base/BJTU/fhy-e3ws278y.jpg",
+        "base/BJTU/fhy-d484z2bquzbp5.jpg",
+        "base/BJTU/fhy-20250506194934.jpg",
+        "base/BJTU/fhy-sadlk456213.jpg",
+        "base/BJTU/fhy-3de87u3tgh.jpg",
+        "base/BJTU/fhy-hddaetazsvaaaa.jpg",
+        "base/BJTU/fhy-20250506194941.jpg",
+        "base/BJTU/fhy-zcd123.jpg",
+        "base/BJTU/fhy-w3rdg6cbi2ihfc.jpg",
+        "base/BJTU/fhy-aidy83964fauh.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "误检",
+        "V",
+        "V",
+        "V"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/fhy_2.png"
+    },
+    {
+      "query_file": "query/jx-12bn3jol13.jpg",
+      "retrieved_files": [
+        "base/BJTU/jx-h0JN134q1Fg1jBo.jpg",
+        "base/BJTU/sy-f1y7FiS5gW44gC.jpg",
+        "base/BJTU/yf-12lnklk123.jpg",
+        "base/BJTU/jx-c415cdae3732c6339cbf8a0a01ffd084.jpg",
+        "base/BJTU/sy-5dr6gafgsiuvba.jpg",
+        "base/BJTU/sy-jfgg1547.jpg",
+        "base/BJTU/sy-5d4afb21277638830ea2b77dae2a809e.png",
+        "base/BJTU/sy-1746580766540.jpg",
+        "base/BJTU/sy-HtqDND682caVRz.jpg",
+        "base/BJTU/jx-yusyrdyrdyuu.jpg"
+      ],
+      "tags": [
+        "误检",
+        "误检",
+        "漏检",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "V",
+        "漏检",
+        "na"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/jx_1.png"
+    },
+    {
+      "query_file": "query/jx-1nl3llnk.jpg",
+      "retrieved_files": [
+        "base/BJTU/jx-dsfoenf21131.jpg",
+        "base/BJTU/jx-jujknknbhvj.jpg",
+        "base/BJTU/jx-h1e4VGqVthVPvE0.jpg",
+        "base/BJTU/jx-c415cdae3732c6339cbf8a0a01ffd084.jpg",
+        "base/BJTU/sy-r2ournb2bur.jpg",
+        "base/BJTU/sy-14446ksafcvanpng.png",
+        "base/BJTU/sy-abc2351.jpg",
+        "base/BJTU/sy-n711i2josf7h401.jpg",
+        "base/BJTU/sy-clp826327854.png",
+        "base/BJTU/jx-fwuirb212342.png"
+      ],
+      "tags": [
+        "误检",
+        "误检",
+        "V",
+        "漏检",
+        "漏检",
+        "V",
+        "V",
+        "V",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/jx_2.png"
+    },
+    {
+      "query_file": "query/kx-1vgyuhy.jpg",
+      "retrieved_files": [
+        "base/BJTU/kx-hkjmnm1132.jpg",
+        "base/BJTU/kx-eukZ6m3FmDLvLKa.jpg",
+        "base/BJTU/kx-hkjwem21075893.jpg",
+        "base/BJTU/kx-dfnoofds32132.jpg",
+        "base/BJTU/yk-1bvjiji.jpg",
+        "base/BJTU/tsg-snareydfg346345.jpeg",
+        "base/BJTU/mh-20240515220849.jpg",
+        "base/BJTU/fhy-6c6yc8fv.jpg",
+        "base/BJTU/tsg-gbyhfuvtnr5cd7.jpg",
+        "base/BJTU/tsg-jhjkib78992310.jpg"
+      ],
+      "tags": [
+        "误检",
+        "误检",
+        "误检",
+        "漏检",
+        "漏检",
+        "误检",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/kx_1.png"
+    },
+    {
+      "query_file": "query/kx-sklapp29080921.jpg",
+      "retrieved_files": [
+        "base/BJTU/kx-n2vcvjnudub3ol.jpg",
+        "base/BJTU/kx-20260511140020_132_105(1).jpg",
+        "base/BJTU/kx-34133413e1c563fe28c70f812d5d6408.jpg",
+        "base/BJTU/tsg-pok373.png",
+        "base/BJTU/kx-jinahadrtadda.jpg",
+        "base/BJTU/kx-fnwfiufe32434.jpg",
+        "base/BJTU/kx-mnavwdavgd.jpg",
+        "base/BJTU/kx-asd3124ds.jpg",
+        "base/BJTU/tsg-3f9681d4b8ff9a455c3ef9946c8c33b.jpg",
+        "base/BJTU/kx-efb4072a49a144f8b9ef788ef7077830.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "误检",
+        "V",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/kx_2.png"
+    },
+    {
+      "query_file": "query/mh-03e1ebaa-d9ca-4cb3-b0ed-770bec526323.png",
+      "retrieved_files": [
+        "base/BJTU/mh-awugd835hfuew7g.jpg",
+        "base/BJTU/mh-sdyuvbdv.jpg",
+        "base/BJTU/mh-fkdfkmdjdf.jpg",
+        "base/BJTU/mh-ocv87246mcsf.jpg",
+        "base/BJTU/mh-3031764962.png",
+        "base/BJTU/mh-sbZyvBlWeYeLnt.jpg",
+        "base/BJTU/mh-adjfgr329847.png",
+        "base/BJTU/mh-20240515220850.jpg",
+        "base/BJTU/mh-8n9o0p1q2r3s.jpg",
+        "base/BJTU/mh-nfyqla85399219.jpg"
+      ],
+      "tags": [
+        "漏检",
+        "误检",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "漏检",
+        "误检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/mh_1.png"
+    },
+    {
+      "query_file": "query/mh-4598jfgknxnvb.jpg",
+      "retrieved_files": [
+        "base/BJTU/mh-7071471963.png",
+        "base/BJTU/mh-ainifa12413.jpeg",
+        "base/BJTU/mh-weyfgh47183627.jpg",
+        "base/BJTU/mh-5876293m.png",
+        "base/BJTU/mh-sbdfndgbndf.jpg",
+        "base/BJTU/mh-zdf781.jpg",
+        "base/BJTU/mh-00iii0wer.jpg",
+        "base/BJTU/mh-293e092qr02qr.jpg",
+        "base/BJTU/mh-0b18e68c28c84bb1c8d2c75e43081deb.jpg",
+        "base/BJTU/mh-xgfafd54610001.jpg"
+      ],
+      "tags": [
+        "V",
+        "误检",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/mh_2.png"
+    },
+    {
+      "query_file": "query/nm-202405152208432.jpg",
+      "retrieved_files": [
+        "base/BJTU/nm-20240515220842.jpg",
+        "base/BJTU/nm-asdaddds.jpg",
+        "base/BJTU/nm-10m260jh860.jpg",
+        "base/BJTU/nm-ayefrg231s5ebn.jpg",
+        "base/BJTU/nm-93Ms1UnLP2B2VNW.jpg",
+        "base/BJTU/nm-uiwkjc29481094.jpg",
+        "base/BJTU/nm-f3b6efed59a558e19e18d530e22348b.jpg",
+        "base/BJTU/nm-202405152208422.jpg",
+        "base/BJTU/nm-fad312.jpg",
+        "base/BJTU/nm-wer3rerfsf.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/nm_1.png"
+    },
+    {
+      "query_file": "query/nm-2egsd1x3e86s5f.jpg",
+      "retrieved_files": [
+        "base/BJTU/nm-xgfafd58912131.jpg",
+        "base/BJTU/nm-clp53482364925.png",
+        "base/BJTU/nm-95c64819985d24d7ff70dedc3e1d6efe.jpeg",
+        "base/BJTU/nm-103br8f0peh9g.jpeg",
+        "base/BJTU/nm-q1w2e3r4t5y6u7i8.jpg",
+        "base/BJTU/nm-48yy0boxbbnb9b.jpg",
+        "base/BJTU/nm-chifbeewk3424.jpg",
+        "base/BJTU/nm-omfgsf83859772.png",
+        "base/BJTU/nm-nidsfusgu3213123.jpg",
+        "base/BJTU/nm-vfjedkfsbf5689.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/nm_2.png"
+    },
+    {
+      "query_file": "query/sjz-202405152208453.jpg",
+      "retrieved_files": [
+        "base/BJTU/sjz-gqyoc74129.png",
+        "base/BJTU/sjz-202405152208431.jpg",
+        "base/BJTU/sjz-27jdbc.png",
+        "base/BJTU/sjz-asdfe3443t.jpg",
+        "base/BJTU/sjz-sdf834r34.jpg",
+        "base/BJTU/sjz-4b47edcc-7357-4a28-a75e-174731e726b1.png",
+        "base/BJTU/sjz-xg4612131.jpg",
+        "base/BJTU/sjz-202505061032521.jpg",
+        "base/BJTU/sjz-sdada251.jpg",
+        "base/BJTU/sjz-4dfhgjfcdfrdtf.png"
+      ],
+      "tags": [
+        "漏检",
+        "V",
+        "V",
+        "V",
+        "V",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/sjz_1.png"
+    },
+    {
+      "query_file": "query/sjz-20250507193257.jpg",
+      "retrieved_files": [
+        "base/BJTU/sjz-20250507193256.jpg",
+        "base/BJTU/sjz-20250507192518.jpg",
+        "base/BJTU/sjz-b73b9dc4e083bea6de2b5bda4318897f.jpg",
+        "base/BJTU/sjz-10448bd820d0602c50b232c97b6f5a43.jpg",
+        "base/BJTU/sjz-vwyfebu9eirgue.jpg",
+        "base/BJTU/sjz-fctygu85146524.jpg",
+        "base/BJTU/sjz-sopqld65483129.jpg",
+        "base/BJTU/sjz-b4573c19942bd783ae0ce0c5866af34f.jpg",
+        "base/BJTU/nm-6b62ba4d967ececcba9753ee2fe27fa7.jpg",
+        "base/BJTU/sjz-ndnakqn2.jpg"
+      ],
+      "tags": [
+        "误检",
+        "误检",
+        "V",
+        "误检",
+        "误检",
+        "误检",
+        "误检",
+        "V",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/sjz_2.png"
+    },
+    {
+      "query_file": "query/sy-3784gfg8743fhr43.jpg",
+      "retrieved_files": [
+        "base/BJTU/sy-r2ournb2bur.jpg",
+        "base/BJTU/sy-abc2351.jpg",
+        "base/BJTU/sy-ungh765k9n.jpg",
+        "base/BJTU/sy-t1dud286jh.jpg",
+        "base/BJTU/sy-sfsrw4r3rferg5te34353.jpg",
+        "base/BJTU/sy-1746580766540.jpg",
+        "base/BJTU/sy-79fb3f1ecf6e05813ff693f2ab6dcf9.jpg",
+        "base/BJTU/sy-14446ksafcvanpng.png",
+        "base/BJTU/sy-n711i2josf7h401.jpg",
+        "base/BJTU/sy-645utfgktfdrt.png"
+      ],
+      "tags": [
+        "误检",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/sy_1.png"
+    },
+    {
+      "query_file": "query/sy-52353189bdd46ef2d500017e52751b8.jpg",
+      "retrieved_files": [
+        "base/BJTU/sy-202405152208452.jpg",
+        "base/BJTU/sy-nfdkjbf654653.jpg",
+        "base/BJTU/sy-gdfg9782.jpg",
+        "base/BJTU/sy-GKbRaOAPYosbjK.png",
+        "base/BJTU/sy-4wesdfncbdgsr.png",
+        "base/BJTU/sy-287gewyvbi.jpg",
+        "base/BJTU/sy-zjybjtu030506025.jpg",
+        "base/BJTU/sy-xgfafdtt612131.jpg",
+        "base/BJTU/sy-589vjsa.jpg",
+        "base/BJTU/sy-zjybjtu030506026.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "漏检",
+        "误检",
+        "误检",
+        "V",
+        "V",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/sy_2.png"
+    },
+    {
+      "query_file": "query/tsg-04.jpg",
+      "retrieved_files": [
+        "base/BJTU/tsg-e87d15330dfa85c531704a609700619.jpg",
+        "base/BJTU/tsg-xgf99d54612131.jpeg",
+        "base/BJTU/tsg-fwkk8d6sc2ql4s.jpg",
+        "base/BJTU/tsg-01.png",
+        "base/BJTU/tsg-p2k1n4s7e5g3t8d0.jpg",
+        "base/BJTU/tsg-gfhbbhij.jpg",
+        "base/BJTU/tsg-jnvkdnskf12313.jpg",
+        "base/BJTU/tsg-8asasda1.jpg",
+        "base/BJTU/tsg-5fdf8db1cb134954c19867cbaac2b050d0094a34.jpeg",
+        "base/BJTU/tsg-3f9681d4b8ff9a455c3ef9946c8c33b.jpg"
+      ],
+      "tags": [
+        "误检",
+        "V",
+        "V",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/tsg_1.png"
+    },
+    {
+      "query_file": "query/tsg-202405152208511.jpg",
+      "retrieved_files": [
+        "base/BJTU/tsg-20240515220851.jpg",
+        "base/BJTU/tsg-fsdnlgl21332.jpg",
+        "base/BJTU/tsg-sf9h23fknsdf.jpg",
+        "base/BJTU/tsg-1449ajshbgd.jpg",
+        "base/BJTU/tsg-sdgfareyfg5356.png",
+        "base/BJTU/tsg-G2H4J6L8N1P3R5T7.png",
+        "base/BJTU/tsg-8e804078b4a1633259706.jpg",
+        "base/BJTU/tsg-202405152208512.jpg",
+        "base/BJTU/tsg-653426h.png",
+        "base/BJTU/tsg-8asasda1.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "误检",
+        "V",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/tsg_2.png"
+    },
+    {
+      "query_file": "query/ty-1kln3l123lk1.png",
+      "retrieved_files": [
+        "base/BJTU/ty-osdfgh8e249oth.jpg",
+        "base/BJTU/ty-nojasffadg124162.jpg",
+        "base/BJTU/ty-jdwozl29304321.jpg",
+        "base/BJTU/ty-20240515220846.jpg",
+        "base/BJTU/ty-dwboub9vgb3uj.jpg",
+        "base/BJTU/ty-1559sagc1.jpg",
+        "base/BJTU/ty-ndsjvjk4354543.jpg",
+        "base/BJTU/ty-dsjkfj12243.jpg",
+        "base/BJTU/ty-qpe2e1eqfq4fqr.jpg",
+        "base/BJTU/kx-vxfftl46181208.jpg"
+      ],
+      "tags": [
+        "误检",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "na",
+        "na"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/ty_1.png"
+    },
+    {
+      "query_file": "query/ty-202405152208461.jpg",
+      "retrieved_files": [
+        "base/BJTU/ty-hhYis0xwbPxsod8.jpg",
+        "base/BJTU/ty-20240515220845.jpg",
+        "base/BJTU/ty-20240515220846.jpg",
+        "base/BJTU/sy-79fb3f1ecf6e05813ff693f2ab6dcf9.jpg",
+        "base/BJTU/sy-t1dud286jh.jpg",
+        "base/BJTU/sy-1746580766540.jpg",
+        "base/BJTU/sy-csd872.jpg",
+        "base/BJTU/sy-tb769nb5dx.jpg",
+        "base/BJTU/sy-202405152208491.jpg",
+        "base/BJTU/sy-I6JIb9uvWTKwua.jpg"
+      ],
+      "tags": [
+        "V",
+        "误检",
+        "漏检",
+        "漏检",
+        "V",
+        "V",
+        "V",
+        "漏检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/ty_2.png"
+    },
+    {
+      "query_file": "query/yf-d6h1hgjdhwujd.jpg",
+      "retrieved_files": [
+        "base/BJTU/yf-ebf18d01935664042dfe9cc32f5d5492.jpg",
+        "base/BJTU/yf-bjk1bl11.jpg",
+        "base/BJTU/yf-cxvbhjvsbfdiw.jpg",
+        "base/BJTU/yf-dnsjfgki43534.jpg",
+        "base/BJTU/yf-12lnklk123.jpg",
+        "base/BJTU/yf-114514la.png",
+        "base/BJTU/sy-cndji9jkwis.jpg",
+        "base/BJTU/sy-abya3yba7ufhg.jpg",
+        "base/BJTU/yf-3993jfnmcujwjnq.jpg",
+        "base/BJTU/yf-cdbewjrbekb18346.jpg"
+      ],
+      "tags": [
+        "V",
+        "误检",
+        "漏检",
+        "误检",
+        "漏检",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检",
+        "na",
+        "na"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/yf_1.png"
+    },
+    {
+      "query_file": "query/yf-dy789j1hdhsyghdjai.jpg",
+      "retrieved_files": [
+        "base/BJTU/yf-12lnklk123.jpg",
+        "base/BJTU/yf-cxvbhjvsbfdiw.jpg",
+        "base/BJTU/yf-ebf18d01935664042dfe9cc32f5d5492.jpg",
+        "base/BJTU/yf-bjk1bl11.jpg",
+        "base/BJTU/yf-114514la.png",
+        "base/BJTU/jx-h0JN134q1Fg1jBo.jpg",
+        "base/BJTU/yf-rwaqfgghgr32.jpg",
+        "base/BJTU/yf-v9l1zjpotkajs.jpg",
+        "base/BJTU/yf-4c90789284.jpg",
+        "base/BJTU/yf-202505072111593.jpg"
+      ],
+      "tags": [
+        "漏检",
+        "误检",
+        "误检",
+        "误检",
+        "漏检",
+        "漏检",
+        "误检",
+        "na",
+        "na",
+        "na",
+        "na"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/yf_2.png"
+    },
+    {
+      "query_file": "query/yk-95ccd6cd9aa831373d98ed85e8b4b963.jpg",
+      "retrieved_files": [
+        "base/BJTU/yk-T6V9X3Z7A2D5G8K1.png",
+        "base/BJTU/yk-sdhiue3.jpg",
+        "base/BJTU/yk-iKYDZ8JuDeegAm7.jpg",
+        "base/BJTU/yk-jipztr12f8hkg.jpg",
+        "base/BJTU/yk-hjkaku21947802.jpg",
+        "base/BJTU/yk-2LdZTDMUNuRFBLA.jpg",
+        "base/BJTU/yk-7n8wrwchxwh73.jpg",
+        "base/BJTU/yk-ahn278.jpg",
+        "base/BJTU/yk-xvccad.jpg",
+        "base/BJTU/yk-fdgmkgn34242.jpg"
+      ],
+      "tags": [
+        "误检",
+        "V",
+        "误检",
+        "误检",
+        "V",
+        "V",
+        "漏检",
+        "误检",
+        "漏检",
+        "漏检",
+        "漏检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/yk_1.png"
+    },
+    {
+      "query_file": "query/yk-dwtutq13843780.jpg",
+      "retrieved_files": [
+        "base/BJTU/yk-m84j3td491mm39.jpg",
+        "base/BJTU/yk-dfsnojfjf3423.jpg",
+        "base/BJTU/yk-baj782.png",
+        "base/BJTU/yk-239dfwf7jhj.jpg",
+        "base/BJTU/yk-f1d8eb81b74679901ca579d318fc65b2.jpg",
+        "base/BJTU/yk-ertfdcv.jpg",
+        "base/BJTU/yk-9c87612e92.jpg",
+        "base/BJTU/yk-ZXqnHH6o6FTeEZo.jpg",
+        "base/BJTU/yk-dnsofjdf2432.png",
+        "base/BJTU/yk-7w6t46t8200107n.jpg"
+      ],
+      "tags": [
+        "误检",
+        "误检",
+        "误检",
+        "误检",
+        "误检",
+        "误检",
+        "漏检",
+        "误检",
+        "误检",
+        "漏检",
+        "误检"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/yk_2.png"
+    },
+    {
+      "query_file": "query/zx-153521.png",
+      "retrieved_files": [
+        "base/BJTU/zx-zjybjtu030506032.jpg",
+        "base/BJTU/zx-sahdkekfwfegwjfh878786gahchasgg33.jpg",
+        "base/BJTU/zx-45844svdfb.jpg",
+        "base/BJTU/zx-1231kjadkahsdk.jpg",
+        "base/BJTU/zx-xgfafd22612119.jpg",
+        "base/BJTU/zx-hsbvdbhjf.jpg",
+        "base/BJTU/zx-apsodh02943807.png",
+        "base/BJTU/zx-bfu8n2e6s2nu82.jpg",
+        "base/BJTU/zx-frqwtwy234.jpg",
+        "base/BJTU/zx-giz62u1xr1.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/zx_1.png"
+    },
+    {
+      "query_file": "query/zx-202405152208482.jpg",
+      "retrieved_files": [
+        "base/BJTU/zx-dfnoef32432.jpg",
+        "base/BJTU/zx-ead421.jpg",
+        "base/BJTU/zx-202505072111591.jpg",
+        "base/BJTU/zx-1456pcankf2.jpg",
+        "base/BJTU/zx-bfu8n2e6s2nu82.jpg",
+        "base/BJTU/zx-ytq269.jpg",
+        "base/BJTU/zx-1231kjadkahsdk.jpg",
+        "base/BJTU/zx-xbxnos7f0g2rs9.jpg",
+        "base/BJTU/zx-g65nd23s5r1bs2.jpg",
+        "base/BJTU/zx-45844svdfb.jpg"
+      ],
+      "tags": [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "误检",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      "output": "/Users/guoyiming/计算机视觉/实验2：检索文本检测/repro/artifacts/showcase_dinov2_dbnet/zx_2.png"
+    }
+  ]
+}

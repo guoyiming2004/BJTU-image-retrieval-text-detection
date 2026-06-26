@@ -1,0 +1,49 @@
+{
+  "seed": 20260623,
+  "num_total": 1494,
+  "num_train": 1192,
+  "num_val": 144,
+  "num_test": 158,
+  "train_prefix_counts": {
+    "fhy": 199,
+    "jx": 14,
+    "kx": 37,
+    "mh": 196,
+    "nm": 114,
+    "sjz": 113,
+    "sy": 187,
+    "tsg": 64,
+    "ty": 33,
+    "yf": 12,
+    "yk": 36,
+    "zx": 187
+  },
+  "val_prefix_counts": {
+    "fhy": 24,
+    "jx": 1,
+    "kx": 4,
+    "mh": 24,
+    "nm": 14,
+    "sjz": 14,
+    "sy": 23,
+    "tsg": 8,
+    "ty": 4,
+    "yf": 1,
+    "yk": 4,
+    "zx": 23
+  },
+  "test_prefix_counts": {
+    "fhy": 26,
+    "jx": 3,
+    "kx": 6,
+    "mh": 25,
+    "nm": 15,
+    "sjz": 15,
+    "sy": 24,
+    "tsg": 8,
+    "ty": 5,
+    "yf": 2,
+    "yk": 5,
+    "zx": 24
+  }
+}
